@@ -1,0 +1,18 @@
+[project.scripts]
+video-stitcher = "video_stitcher_cli.main:app"
+
+[project]
+name = "video-stitcher-cli"
+version = "0.1.0"
+description = "A global CLI tool to join numerically ordered MP4 videos."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "rich>=14.3.3",
+    "typer>=0.24.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+]
